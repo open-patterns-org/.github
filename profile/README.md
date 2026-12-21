@@ -18,4 +18,4 @@ An open JSON format for 2D garment patterns: the pieces of a garment, every size
 
 Questions, implementations and feedback on the format are welcome in the [issues](https://github.com/open-patterns-org/open-pattern-format/issues). If you produce or consume OPF in a tool, let us know.
 
-The specification and taxonomy are licensed under CC BY 4.0; schemas and code under Apache 2.0. Maintained by [PixaScale GmbH](https://pixascale.com).
+The specification and taxonomy are licensed under CC BY 4.0; schemas and code under Apache 2.0. Maintained by [PixaScale GmbH](https://pixascale.com) · [Legal notice](https://open-patterns.org/legal-notice/) · [Privacy](https://open-patterns.org/privacy/)
