@@ -16,7 +16,7 @@ An open JSON format for 2D garment patterns: the pieces of a garment, every size
 
 ### Tools
 
-- ⌨️ [`opf-cli`](https://github.com/open-patterns-org/opf-cli): one command to verify, convert and draw OPF patterns, for people, scripts and coding agents
+- ⌨️ [`opf-cli`](https://github.com/open-patterns-org/opf-cli): one command to verify, summarize, convert and draw OPF patterns, for people, scripts and coding agents
 - 📦 [`@open-patterns/opf`](https://www.npmjs.com/package/@open-patterns/opf): types, JSON Schemas, the taxonomy and a validator for JavaScript and TypeScript
 - 🔄 [`dxf2opf`](https://github.com/open-patterns-org/dxf2opf): converts ASTM/AAMA DXF patterns from CAD systems to OPF
 - 📐 [`opf2dxf`](https://github.com/open-patterns-org/opf2dxf): converts OPF patterns to ASTM/AAMA DXF for pattern CAD systems
@@ -24,6 +24,7 @@ An open JSON format for 2D garment patterns: the pieces of a garment, every size
 
 ```bash
 npx @open-patterns/opf-cli verify pattern.opf.json
+npx @open-patterns/opf-cli image pattern.opf.json -o pattern.png
 npx @open-patterns/dxf2opf pattern.dxf -o pattern.opf.json
 npx @open-patterns/opf2dxf pattern.opf.json -o pattern.dxf
 npx @open-patterns/opf2svg pattern.opf.json -o pattern.svg
