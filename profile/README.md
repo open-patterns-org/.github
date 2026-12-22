@@ -14,6 +14,15 @@ An open JSON format for 2D garment patterns: the pieces of a garment, every size
 - 🧩 [JSON Schema](https://open-patterns.org/schema/opf-0.5.0.json) and a [worked example](https://github.com/open-patterns-org/open-pattern-format/blob/main/examples/minimal.opf.json)
 - 📦 [Releases](https://github.com/open-patterns-org/open-pattern-format/releases)
 
+### Tools
+
+- 📦 [`@open-patterns/opf`](https://www.npmjs.com/package/@open-patterns/opf): types, JSON Schemas, the taxonomy and a validator for JavaScript and TypeScript
+- 🖼️ [`opf2svg`](https://github.com/open-patterns-org/opf2svg): draws OPF patterns as SVG at true scale, with every size, seams, topstitches and classification
+
+```bash
+npx @open-patterns/opf2svg pattern.opf.json -o pattern.svg
+```
+
 ### Get involved
 
 Questions, implementations and feedback on the format are welcome in the [issues](https://github.com/open-patterns-org/open-pattern-format/issues). If you produce or consume OPF in a tool, let us know.
