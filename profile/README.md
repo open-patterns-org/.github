@@ -12,6 +12,7 @@ An open JSON format for 2D garment patterns: the pieces of a garment, every size
 - 🏷️ [Garment Taxonomy](https://open-patterns.org/taxonomy/): the shared vocabulary for pieces and garments, version 0.1.0
 - 🗺️ [Roadmap](https://open-patterns.org/roadmap/): named edges, measurements, grading and more
 - 🧩 [JSON Schema](https://open-patterns.org/schema/opf-0.5.0.json) and a [worked example](https://github.com/open-patterns-org/open-pattern-format/blob/main/examples/minimal.opf.json)
+- 🛝 [Playground](https://open-patterns.org/playground/): view OPF and DXF files in the browser
 - 📦 [Releases](https://github.com/open-patterns-org/open-pattern-format/releases)
 
 ### Tools
