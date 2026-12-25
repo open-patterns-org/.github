@@ -21,6 +21,7 @@ An open JSON format for 2D garment patterns: the pieces of a garment, every size
 - 🔄 [`dxf2opf`](https://github.com/open-patterns-org/dxf2opf): converts ASTM/AAMA DXF patterns from CAD systems to OPF
 - 📐 [`opf2dxf`](https://github.com/open-patterns-org/opf2dxf): converts OPF patterns to ASTM/AAMA DXF for pattern CAD systems
 - 🖼️ [`opf2svg`](https://github.com/open-patterns-org/opf2svg): draws OPF patterns as SVG at true scale, with every size, seams, topstitches and classification
+- 🔍 [`opf-react`](https://github.com/open-patterns-org/opf-react): shows OPF patterns in React apps, with the parts to build your own viewer; try it in the [playbook](https://open-patterns-org.github.io/opf-react/)
 
 ```bash
 npx @open-patterns/opf-cli verify pattern.opf.json
